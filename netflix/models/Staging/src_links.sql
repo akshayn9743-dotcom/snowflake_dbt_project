@@ -6,4 +6,3 @@ SELECT
     imdbId AS imdb_id,
     tmdbId AS tmdb_id
 FROM raw_links
-    
